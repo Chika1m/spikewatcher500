@@ -2,10 +2,10 @@
   "$schema": "https://railway.app/railway.schema.json",
   "build": {
     "builder": "NIXPACKS",
-    "buildCommand": "pip3 install -r requirements-3.txt"
+    "buildCommand": "python -m pip install -r requirements-3.txt"
   },
   "deploy": {
-    "startCommand": "python3 main-3.py",
+    "startCommand": "python main-3.py",
     "restartPolicyType": "ON_FAILURE"
   }
 }
